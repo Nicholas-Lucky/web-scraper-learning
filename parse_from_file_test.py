@@ -6,7 +6,7 @@ import zipfile
 infotable_data = None
 
 # ZipFile can take a filepath in its construction, can be a relative filepath, and a mode (r for reed, w for write)
-with zipfile.ZipFile("test_data/01jun2026-31aug2026_form13f.zip", mode="r") as archive:
+with zipfile.ZipFile("not_automated_test_data/test_data/01jun2026-31aug2026_form13f.zip", mode="r") as archive:
     # archive is the archive variable itself I think
 
     # In the archive, open an INFOTABLE.tsv (might potentially have the 13FS information in the actual data scrapper?)
@@ -18,7 +18,7 @@ with zipfile.ZipFile("test_data/01jun2026-31aug2026_form13f.zip", mode="r") as a
 
 if infotable_data is not None:
     # Work with infotable_data
-    pass
+    print("infotable_data is not None")
 
 else:
     print("infotable_data is either not found or has no data")

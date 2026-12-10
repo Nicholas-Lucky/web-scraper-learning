@@ -45,3 +45,5 @@
 ### [Solution to 403 Client Error: Forbidden for url with Python 3](https://tariyekorogha.medium.com/solution-to-403-client-error-forbidden-for-url-with-python-3-180effbdb21)
 
 ### [Here's Why You're Getting 403 in Python Requests and How to Fix It](https://scrape.do/blog/python-requests-403-forbidden/)
+
+### [Using Beautiful Soup to log in web page and download multiple zip files](https://stackoverflow.com/questions/70120185/using-beautiful-soup-to-log-in-web-page-and-download-multiple-zip-files)
