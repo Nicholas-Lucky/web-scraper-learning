@@ -32,6 +32,16 @@
 
 ### [pandas.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
 
+### [How to load a tsv file into a Pandas DataFrame?](https://stackoverflow.com/questions/9652832/how-to-load-a-tsv-file-into-a-pandas-dataframe)
+
+### [Pandas DataFrame head() Method](https://www.w3schools.com/python/pandas/ref_df_head.asp)
+
+### [pandas.DataFrame.columns](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.columns.html)
+
+### [Get list from pandas dataframe column or row?](https://stackoverflow.com/questions/22341271/get-list-from-pandas-dataframe-column-or-row)
+
+### [pandas.DataFrame.merge](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html)
+
 # Python Methods
 
 ### [Python String replace() Method](https://www.w3schools.com/python/ref_string_replace.asp)
@@ -47,3 +57,10 @@
 ### [Here's Why You're Getting 403 in Python Requests and How to Fix It](https://scrape.do/blog/python-requests-403-forbidden/)
 
 ### [Using Beautiful Soup to log in web page and download multiple zip files](https://stackoverflow.com/questions/70120185/using-beautiful-soup-to-log-in-web-page-and-download-multiple-zip-files)
+
+# SQL
+
+### [SQL Joins](https://www.w3schools.com/sql/sql_join.asp)
+
+### [Types of Joins](https://knowthecode.io/labs/get-posts-by-terms/episode-6)
+
