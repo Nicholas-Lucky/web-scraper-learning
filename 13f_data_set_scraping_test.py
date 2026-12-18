@@ -95,8 +95,18 @@ def main():
         have rows, we should prob have data in those rows instead of just a NaN or smth that might otherwise
         be a little complex to extract some type of data from. Although ACCESSION_NUMBERS with no subsequent
         data may or may not be interesting as well """
-    submission_coverpage_data_file = pd.merge(left=submission_data_file, right=coverpage_data_file, on="ACCESSION_NUMBER", how="inner")
-    submission_coverpage_infotable_data_file = pd.merge(left=submission_coverpage_data_file, right=infotable_data_file, on="ACCESSION_NUMBER", how="inner")
+    submission_coverpage_data_file = pd.merge(left=submission_data_file,
+                                              right=coverpage_data_file,
+                                              on="ACCESSION_NUMBER",
+                                              how="inner",
+                                              validate="one_to_one")
+
+    submission_coverpage_infotable_data_file = pd.merge(left=submission_coverpage_data_file,
+                                                        right=infotable_data_file,
+                                                        on="ACCESSION_NUMBER",
+                                                        how="inner",
+                                                        validate="one_to_many")
+    
     print(submission_coverpage_infotable_data_file.head())
     print(submission_coverpage_infotable_data_file.columns.to_list())
 
